@@ -19,9 +19,13 @@ HandHalo is an AI-powered gesture recognition system that allows you to control 
 
 ## 🎬 Demo
 
-<video src="docs/video.mp4" width="640" controls autoplay loop muted></video>
+https://github.com/user-attachments/assets/d7556326-8b9f-412e-8858-48b5bb138ea8
 
-*Demo: Hand gesture control in action*
+### Screenshots
+
+| Camera View | Skeleton Only |
+|-------------|---------------|
+| ![Camera](docs/screenshot_camera.png) | ![Skeleton](docs/screenshot_skeleton.png) |
 
 ## 📋 Requirements
 
