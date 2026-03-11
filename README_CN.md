@@ -19,9 +19,9 @@ HandHalo 是一个基于 AI 的手势识别系统，让你通过摄像头捕捉�
 
 ## 🎬 演示
 
-https://github.com/user-attachments/assets/video.mp4
+<video src="docs/video.mp4" width="640" controls autoplay loop muted></video>
 
-或查看演示视频：`docs/video.mp4`
+*演示：手势控制实际操作*
 
 ## 📋 环境要求
 

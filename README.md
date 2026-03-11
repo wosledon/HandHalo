@@ -19,9 +19,9 @@ HandHalo is an AI-powered gesture recognition system that allows you to control 
 
 ## 🎬 Demo
 
-https://github.com/user-attachments/assets/video.mp4
+<video src="docs/video.mp4" width="640" controls autoplay loop muted></video>
 
-Or watch the demo video: `docs/video.mp4`
+*Demo: Hand gesture control in action*
 
 ## 📋 Requirements
 
@@ -60,20 +60,20 @@ python main.py --camera 1
 
 ### Supported Gestures
 
-| Gesture | Description | Default Action |
-|---------|-------------|----------------|
-| ☝️ Pointing | Index finger extended | Mouse move |
-| 👊 Fist | All fingers closed | Part of "grab" action |
-| ✋ Open Palm | All fingers extended | Part of "grab" action |
-| 👌 Pinch | Thumb and index close | Mouse click |
+| Gesture     | Description           | Default Action        |
+| ----------- | --------------------- | --------------------- |
+| ☝️ Pointing  | Index finger extended | Mouse move            |
+| 👊 Fist      | All fingers closed    | Part of "grab" action |
+| ✋ Open Palm | All fingers extended  | Part of "grab" action |
+| 👌 Pinch     | Thumb and index close | Mouse click           |
 
 ### Action Sequences
 
-| Action | Sequence | Binding |
-|--------|----------|---------|
-| **Grab** | Open palm → Fist | Screenshot |
-| **Release** | Fist → Open palm | - |
-| **Click** | Quick pinch | Mouse click |
+| Action      | Sequence         | Binding     |
+| ----------- | ---------------- | ----------- |
+| **Grab**    | Open palm → Fist | Screenshot  |
+| **Release** | Fist → Open palm | -           |
+| **Click**   | Quick pinch      | Mouse click |
 
 ## ⚙️ Configuration
 
