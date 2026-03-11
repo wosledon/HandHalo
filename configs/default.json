@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "camera": {
+    "device_id": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30
+  },
+  "detection": {
+    "confidence_threshold": 0.7,
+    "tracking_confidence": 0.5,
+    "max_num_hands": 2
+  },
+  "mouse_control": {
+    "enabled": true,
+    "mode": "index_finger",
+    "tracking_hand": "right",
+    "smooth_factor": 0.7,
+    "sensitivity": 1.5,
+    "dead_zone": 0.01,
+    "pinch_threshold": 0.10,
+    "click_cooldown": 0.3
+  },
+  "visualization": {
+    "show_camera": true,
+    "show_landmarks": true,
+    "show_skeleton": true,
+    "show_connections": true,
+    "show_gesture_name": true,
+    "show_tracking_info": true,
+    "show_gesture_panel": true,
+    "mirror_camera": false,
+    "window_always_on_top": true
+  },
+  "enabled_gestures": ["fist", "open_palm", "pointing", "pinch"],
+  "bindings": [
+    {
+      "name": "截图",
+      "enabled": true,
+      "binding_type": "action",
+      "action_type_name": "grab",
+      "hand": "right",
+      "trigger": "enter",
+      "action_target_type": "system",
+      "action": "screenshot",
+      "params": {
+        "save_path": "~/Pictures/Screenshots"
+      },
+      "cooldown": 1.0
+    },
+    {
+      "name": "鼠标移动",
+      "enabled": true,
+      "binding_type": "gesture",
+      "gesture_type": "pointing",
+      "hand": "right",
+      "trigger": "hold",
+      "action_target_type": "mouse",
+      "action": "move",
+      "params": {
+        "tracking_point": "index_tip"
+      },
+      "cooldown": 0.0
+    },
+    {
+      "name": "鼠标点击",
+      "enabled": true,
+      "binding_type": "action",
+      "action_type_name": "click",
+      "hand": "right",
+      "trigger": "enter",
+      "action_target_type": "mouse",
+      "action": "click",
+      "params": {
+        "button": "left"
+      },
+      "cooldown": 0.3
+    }
+  ]
+}

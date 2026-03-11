@@ -1,0 +1,20 @@
+# 核心依赖
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# 输入模拟
+pyautogui>=0.9.54
+pynput>=1.7.6
+
+# 系统操作
+Pillow>=10.0.0
+
+# GUI
+PyQt6>=6.5.0
+pystray>=0.19.4
+Pillow>=10.0.0
+
+# 配置和工具
+pydantic>=2.0.0
+click>=8.1.0
